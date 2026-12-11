@@ -11,7 +11,7 @@ public class Main {
         flota.add(new Furgoneta("5678DEF", 60));
         flota.add(new Moto("9012GHI", 25));
 
-        int dias = 3;
+        int dias = 7;
         double total = 0;
         for (Vehiculo v : flota) {
             double precio = v.precioAlquiler(dias);
